@@ -1,0 +1,53 @@
+# Python cache and artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Datasets and model outputs (DO NOT PUSH)
+data/
+dataset/
+out/
+outputs/
+models/
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.bin
+
+# HuggingFace cache
+~/.cache/huggingface/
+transformers_cache/
+nlp_cache/
+
+# Local config
+*.env
+*.ini
+*.jsonl.lock
+
+# OS generated files
+.DS_Store
+Thumbs.db
